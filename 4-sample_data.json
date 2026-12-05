@@ -1,0 +1,22 @@
+{
+  "corpus": [
+    {"id": "d1", "text": "A circuit breaker stops calls to a failing service after repeated errors and retries after a cool-down period."},
+    {"id": "d2", "text": "Redis stores session data in memory and supports key expiry, which suits short-lived chat session state."},
+    {"id": "d3", "text": "Word error rate counts substitutions, deletions and insertions divided by the number of reference words."},
+    {"id": "d4", "text": "A Kubernetes liveness probe restarts a container that stops responding, while a readiness probe removes it from the service until it recovers."},
+    {"id": "d5", "text": "BM25 ranks documents by term frequency and inverse document frequency with length normalisation."},
+    {"id": "d6", "text": "Voice activity detection finds speech segments in audio so a voice agent can detect when the caller starts or stops talking."},
+    {"id": "d7", "text": "The Model Context Protocol lets a client discover and call tools exposed by a server over JSON-RPC."},
+    {"id": "d8", "text": "Postgres uses an index to avoid scanning the whole table, and an EXPLAIN plan shows whether the index is used."}
+  ],
+  "questions": [
+    {"question": "What does a circuit breaker do?", "relevant": ["d1"], "reference_answer": "It stops calls to a failing service after repeated errors."},
+    {"question": "How is word error rate computed?", "relevant": ["d3"], "reference_answer": "Substitutions, deletions and insertions divided by reference words."},
+    {"question": "Which probe restarts a stuck container in Kubernetes?", "relevant": ["d4"], "reference_answer": "The liveness probe restarts a container that stops responding."},
+    {"question": "How do I keep chat session state with expiry?", "relevant": ["d2"], "reference_answer": "Redis supports key expiry for session state."},
+    {"question": "How does BM25 rank documents?", "relevant": ["d5"], "reference_answer": "By term frequency and inverse document frequency with length normalisation."},
+    {"question": "How do I check my query uses an index?", "relevant": ["d8"], "reference_answer": "An EXPLAIN plan shows whether the index is used."},
+    {"question": "How do clients find tools on an MCP server?", "relevant": ["d7"], "reference_answer": "The client discovers tools over JSON-RPC."},
+    {"question": "How does an agent know the caller stopped speaking?", "relevant": ["d6"], "reference_answer": "Voice activity detection finds when speech starts and stops."}
+  ]
+}
